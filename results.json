@@ -1,0 +1,79 @@
+{
+    "best_model": "Logistic Regression",
+    "models": {
+        "Logistic Regression": {
+            "accuracy": 0.8892480211081795,
+            "macro_f1": 0.8510124250022865,
+            "report": {
+                "High": {
+                    "precision": 0.7645006541648496,
+                    "recall": 0.859313725490196,
+                    "f1-score": 0.8091391645511193,
+                    "support": 2040.0
+                },
+                "Medium": {
+                    "precision": 0.7645161290322581,
+                    "recall": 0.8861653510594101,
+                    "f1-score": 0.8208581874158168,
+                    "support": 2407.0
+                },
+                "Low": {
+                    "precision": 0.9521683040587476,
+                    "recall": 0.895640810230561,
+                    "f1-score": 0.923039923039923,
+                    "support": 10713.0
+                },
+                "accuracy": 0.8892480211081795,
+                "macro avg": {
+                    "precision": 0.8270616957519517,
+                    "recall": 0.8803732955933891,
+                    "f1-score": 0.8510124250022865,
+                    "support": 15160.0
+                },
+                "weighted avg": {
+                    "precision": 0.8971207584735026,
+                    "recall": 0.8892480211081795,
+                    "f1-score": 0.8914891984380507,
+                    "support": 15160.0
+                }
+            }
+        },
+        "Complement Naive Bayes": {
+            "accuracy": 0.8530343007915567,
+            "macro_f1": 0.7905569887653829,
+            "report": {
+                "High": {
+                    "precision": 0.7513980681240467,
+                    "recall": 0.7245098039215686,
+                    "f1-score": 0.7377090092338408,
+                    "support": 2040.0
+                },
+                "Medium": {
+                    "precision": 0.7249388753056235,
+                    "recall": 0.739094308267553,
+                    "f1-score": 0.7319481588150586,
+                    "support": 2407.0
+                },
+                "Low": {
+                    "precision": 0.9009218735450228,
+                    "recall": 0.9031083730047605,
+                    "f1-score": 0.9020137982472497,
+                    "support": 10713.0
+                },
+                "accuracy": 0.8530343007915567,
+                "macro avg": {
+                    "precision": 0.792419605658231,
+                    "recall": 0.7889041617312941,
+                    "f1-score": 0.790556988765383,
+                    "support": 15160.0
+                },
+                "weighted avg": {
+                    "precision": 0.8528598920264856,
+                    "recall": 0.8530343007915567,
+                    "f1-score": 0.8529023362617195,
+                    "support": 15160.0
+                }
+            }
+        }
+    }
+}

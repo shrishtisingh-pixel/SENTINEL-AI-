@@ -1,0 +1,10 @@
+
+datasets
+huggingface_hub
+pyarrow
+pandas
+numpy
+scikit-learn
+matplotlib
+joblib
+streamlit

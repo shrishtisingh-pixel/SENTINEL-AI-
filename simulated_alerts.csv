@@ -1,0 +1,11 @@
+case_id,assigned_team,priority,score,message,alert_status
+1,Team A,High,100.0,#FloodHouston death toll 14. #HurricaneHarvey,SIMULATED
+2,Team B,High,100.0,Storm deaths: Death toll from Harvey passes 40  via @houstonchron,SIMULATED
+3,Team A,High,100.0,Greece wildfires: At least 60 killed as death toll expected to rise  #Greece #news,SIMULATED
+4,Team B,High,100.0,First Responder Found Dead as Hurricane Harvey Death Toll Rises,SIMULATED
+5,Team A,High,100.0,Ecuador Earthquake Leaves Dozens Dead As Death Toll Continues To Rise,SIMULATED
+6,Team B,High,100.0,"5 people confirmed dead at Florida nursing home, raising U.S. death toll from #HurricaneIrma to at least 28",SIMULATED
+7,Team A,High,100.0,California wildfire: Coroners search for those killed in blaze: At least 42 people were confirmed dead.,SIMULATED
+8,Team B,High,100.0,RT @anadoluagency: #Greece: Death toll from wildfires hits 74,SIMULATED
+9,Team A,High,100.0,RT @dabeard: Death toll rises to 23 people in Californias #CampFire; @AP reports 110 still missing  #CaliforniaWild,SIMULATED
+10,Team B,High,100.0,Ecuador earthquake: Rubble combed as death toll soars: President says almost 300 people dead and many   #AJNews,SIMULATED
